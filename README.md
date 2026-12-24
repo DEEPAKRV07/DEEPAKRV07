@@ -2,7 +2,6 @@
   <img width="100%" src="./assets/neural-banner.svg" alt="Deepak R V — AI/ML, Computer Vision and XR" />
   <h3>Computer Vision & AI R&D · Software Engineering · Creative Technology</h3>
   <a href="https://www.linkedin.com/in/deepakrv07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://deepakrv07.github.io/portfolio-website-dedicated/"><img src="https://img.shields.io/badge/Portfolio-087F5B?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/DEEPAKRV07?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </div>
 
